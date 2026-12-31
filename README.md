@@ -1,12 +1,10 @@
-# Python SDK for Upstox API
+# Upstox Python SDK
 
-The official Python library for communicating with the Upstox APIs.
+This fork preserves an earlier version of the Upstox Python client. It contains examples of API requests and live market data subscriptions.
 
-Upstox Python library provides an easy to use wrapper over the HTTPs APIs.
+*Historical fork, 2017.*
 
-The HTTP calls have been converted to methods and JSON responses are wrapped into Python-compatible objects.
-
-Websocket connections are handled automatically with the library
+See the [upstream repository](https://github.com/upstox/upstox-python) for current project information. The instructions below document the original version.
 
 ## Installation
 
